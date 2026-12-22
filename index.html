@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>Photo Gallery</h1>
+
+  <div id="image">
+    Hover over an image below to display here.
+  </div>
+
+  <div class="gallery">
+    <img class="preview" src="mountain-lake.jpg"
+      alt="A mountain lake surrounded by green trees"
+      onmouseover="upDate(this)" onmouseleave="undo()"
+      onfocus="upDate(this)" onblur="undo()" tabindex="0">
+
+    <img class="preview" src="tropical-beach.jpg"
+      alt="A tropical beach with palm trees and turquoise water"
+      onmouseover="upDate(this)" onmouseleave="undo()"
+      onfocus="upDate(this)" onblur="undo()" tabindex="0">
+
+    <img class="preview" src="sunflower-field.jpg"
+      alt="A wide field filled with yellow sunflowers"
+      onmouseover="upDate(this)" onmouseleave="undo()"
+      onfocus="upDate(this)" onblur="undo()" tabindex="0">
+
+    <img class="preview" src="paris-evening.jpg"
+      alt="The Eiffel Tower illuminated at evening"
+      onmouseover="upDate(this)" onmouseleave="undo()"
+      onfocus="upDate(this)" onblur="undo()" tabindex="0">
+
+    <img class="preview" src="cherry-blossom.jpg"
+      alt="A pink cherry blossom flower in spring"
+      onmouseover="upDate(this)" onmouseleave="undo()"
+      onfocus="upDate(this)" onblur="undo()" tabindex="0">
+
+    <img class="preview" src="desert-tree.jpg"
+      alt="A lone tree in a golden desert"
+      onmouseover="upDate(this)" onmouseleave="undo()"
+      onfocus="upDate(this)" onblur="undo()" tabindex="0">
+  </div>
+</body>
+</html>
